@@ -226,7 +226,8 @@ ol.five li::before { content: counter(f); display: grid; place-items: center; wi
   ol.five > li + li { margin-top: .7rem; }
   .toc { display: none; }
   .hero h1 { font-size: 2.3rem; }
-  .ch > h2 { font-size: 1.7rem; break-after: avoid; }
+  .ch > h2 { font-size: 1.7rem; break-after: avoid; break-inside: avoid; }
+  .card:has(> .bars) { break-inside: avoid; }
   .ch > h2 + p, h3, .flow-head { break-after: avoid; }
   p { orphans: 3; widows: 3; }
   .ch > p { break-inside: avoid; }
